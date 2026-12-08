@@ -1,0 +1,6 @@
+Product,TotalQuantity,TotalRevenue,Orders,AvgOrderValue,RevenueRank,RevenuePct
+Laptop,39,2144000,14,153142.85714285713,1,65.07
+Phone,19,480000,5,96000.0,2,14.57
+Tablet,21,371000,6,61833.333333333336,3,11.26
+Monitor,18,216000,7,30857.14285714286,4,6.56
+Headphones,30,84000,8,10500.0,5,2.55
